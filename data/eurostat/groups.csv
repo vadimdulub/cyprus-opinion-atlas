@@ -117,3 +117,6 @@ x_Y55_64_F,Women 55–64,Женщины 55–64,Γυναίκες 55–64,Kadınl
 x_Y55_64_M,Men 55–64,Мужчины 55–64,Άνδρες 55–64,Erkekler 55–64
 x_Y65_74_F,Women 65–74,Женщины 65–74,Γυναίκες 65–74,Kadınlar 65–74
 x_Y65_74_M,Men 65–74,Мужчины 65–74,Άνδρες 65–74,Erkekler 65–74
+x_DEG1,Cities,Крупные города,Πόλεις,Kentler
+x_DEG2,Towns and suburbs,Малые города и пригороды,Κωμοπόλεις και προάστια,Kasabalar ve banliyöler
+x_DEG3,Rural areas,Сельские районы,Αγροτικές περιοχές,Kırsal alanlar
