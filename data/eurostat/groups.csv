@@ -1,0 +1,119 @@
+﻿group,name_en,name_ru,name_el,name_tr
+CY,Cyprus,Кипр,Κύπρος,Kıbrıs
+x_F,Women,Женщины,Γυναίκες,Kadınlar
+x_M,Men,Мужчины,Άνδρες,Erkekler
+x_ED0-2,Up to lower secondary,До основного общего включительно,Έως γυμνάσιο,En fazla ortaokul
+x_ED3_4,"Upper secondary or post-secondary, non-tertiary","Полное среднее или послесреднее, без высшего",Λύκειο ή μεταδευτεροβάθμια μη τριτοβάθμια εκπαίδευση,Lise veya yükseköğretim dışı lise sonrası eğitim
+x_ED5-8,Tertiary education,Высшее образование,Τριτοβάθμια εκπαίδευση,Yükseköğretim
+x_Y16-24,16–24,16–24,16–24,16–24
+x_Y16-29,16–29,16–29,16–29,16–29
+x_Y25-34,25–34,25–34,25–34,25–34
+x_Y35-49,35–49,35–49,35–49,35–49
+x_Y50-64,50–64,50–64,50–64,50–64
+x_Y65-74,65–74,65–74,65–74,65–74
+x_Y_GE65,65+,65+,65+,65+
+x_Y_GE75,75+,75+,75+,75+
+x_Y16-24_F,Women 16–24,Женщины 16–24,Γυναίκες 16–24,Kadınlar 16–24
+x_Y16-24_M,Men 16–24,Мужчины 16–24,Άνδρες 16–24,Erkekler 16–24
+x_Y16-29_F,Women 16–29,Женщины 16–29,Γυναίκες 16–29,Kadınlar 16–29
+x_Y16-29_M,Men 16–29,Мужчины 16–29,Άνδρες 16–29,Erkekler 16–29
+x_Y25-34_F,Women 25–34,Женщины 25–34,Γυναίκες 25–34,Kadınlar 25–34
+x_Y25-34_M,Men 25–34,Мужчины 25–34,Άνδρες 25–34,Erkekler 25–34
+x_Y35-49_F,Women 35–49,Женщины 35–49,Γυναίκες 35–49,Kadınlar 35–49
+x_Y35-49_M,Men 35–49,Мужчины 35–49,Άνδρες 35–49,Erkekler 35–49
+x_Y50-64_F,Women 50–64,Женщины 50–64,Γυναίκες 50–64,Kadınlar 50–64
+x_Y50-64_M,Men 50–64,Мужчины 50–64,Άνδρες 50–64,Erkekler 50–64
+x_Y65-74_F,Women 65–74,Женщины 65–74,Γυναίκες 65–74,Kadınlar 65–74
+x_Y65-74_M,Men 65–74,Мужчины 65–74,Άνδρες 65–74,Erkekler 65–74
+x_Y_GE65_F,Women 65+,Женщины 65+,Γυναίκες 65+,Kadınlar 65+
+x_Y_GE65_M,Men 65+,Мужчины 65+,Άνδρες 65+,Erkekler 65+
+x_Y_GE75_F,Women 75+,Женщины 75+,Γυναίκες 75+,Kadınlar 75+
+x_Y_GE75_M,Men 75+,Мужчины 75+,Άνδρες 75+,Erkekler 75+
+x_Y30-64,30–64,30–64,30–64,30–64
+x_Y30-64_F,Women 30–64,Женщины 30–64,Γυναίκες 30–64,Kadınlar 30–64
+x_Y30-64_M,Men 30–64,Мужчины 30–64,Άνδρες 30–64,Erkekler 30–64
+x_Y35-44,35–44,35–44,35–44,35–44
+x_Y45-54,45–54,45–54,45–54,45–54
+x_Y55-64,55–64,55–64,55–64,55–64
+x_Y35-44_F,Women 35–44,Женщины 35–44,Γυναίκες 35–44,Kadınlar 35–44
+x_Y35-44_M,Men 35–44,Мужчины 35–44,Άνδρες 35–44,Erkekler 35–44
+x_Y45-54_F,Women 45–54,Женщины 45–54,Γυναίκες 45–54,Kadınlar 45–54
+x_Y45-54_M,Men 45–54,Мужчины 45–54,Άνδρες 45–54,Erkekler 45–54
+x_Y55-64_F,Women 55–64,Женщины 55–64,Γυναίκες 55–64,Kadınlar 55–64
+x_Y55-64_M,Men 55–64,Мужчины 55–64,Άνδρες 55–64,Erkekler 55–64
+x_A1,One adult,Один взрослый,Ένας ενήλικας,Bir yetişkin
+x_A2,Two adults,Двое взрослых,Δύο ενήλικες,İki yetişkin
+x_A1_DCH,Single parent,Один родитель с детьми,Μονογονεϊκή οικογένεια,Tek ebeveyn
+x_A2_DCH1,"Two adults, one child","Двое взрослых, один ребёнок","Δύο ενήλικες, ένα παιδί","İki yetişkin, bir çocuk"
+x_A2_DCH2,"Two adults, two children","Двое взрослых, двое детей","Δύο ενήλικες, δύο παιδιά","İki yetişkin, iki çocuk"
+x_A2_DCH_GE3,"Two adults, 3+ children","Двое взрослых, 3+ детей","Δύο ενήλικες, 3+ παιδιά","İki yetişkin, en az üç çocuk"
+x_DCH,With dependent children,С детьми на иждивении,Με εξαρτώμενα παιδιά,Bakmakla yükümlü olduğu çocuğu olanlar
+x_NDCH,No dependent children,Без детей на иждивении,Χωρίς εξαρτώμενα παιδιά,Bakmakla yükümlü olduğu çocuğu olmayanlar
+x_A1_GE65,One adult aged 65+,Один взрослый 65+,Ένας ενήλικας 65+,65 yaş ve üzeri bir yetişkin
+x_B_60,Below 60% of median income,Ниже 60% медианы дохода,Κάτω από το 60% του διάμεσου εισοδήματος,Medyan gelirin %60’ının altında
+x_A_60,Above 60% of median income,Выше 60% медианы дохода,Πάνω από το 60% του διάμεσου εισοδήματος,Medyan gelirin %60’ının üzerinde
+x_Y_LT18,<18,<18,<18,<18
+x_Y18-64,18–64,18–64,18–64,18–64
+x_Y_LT18_F,Women <18,Женщины <18,Γυναίκες <18,Kadınlar <18
+x_Y_LT18_M,Men <18,Мужчины <18,Άνδρες <18,Erkekler <18
+x_Y18-64_F,Women 18–64,Женщины 18–64,Γυναίκες 18–64,Kadınlar 18–64
+x_Y18-64_M,Men 18–64,Мужчины 18–64,Άνδρες 18–64,Erkekler 18–64
+x_EMP,Employed,Работающие,Εργαζόμενοι,Çalışanlar
+x_UNE,Unemployed,Безработные,Άνεργοι,İşsizler
+x_RET,Retired,Пенсионеры,Συνταξιούχοι,Emekliler
+x_QU1,Income quintile 1,Квинтиль дохода 1,Πεμπτημόριο εισοδήματος 1,1. gelir dilimi (%20)
+x_QU2,Income quintile 2,Квинтиль дохода 2,Πεμπτημόριο εισοδήματος 2,2. gelir dilimi (%20)
+x_QU3,Income quintile 3,Квинтиль дохода 3,Πεμπτημόριο εισοδήματος 3,3. gelir dilimi (%20)
+x_QU4,Income quintile 4,Квинтиль дохода 4,Πεμπτημόριο εισοδήματος 4,4. gelir dilimi (%20)
+x_QU5,Income quintile 5,Квинтиль дохода 5,Πεμπτημόριο εισοδήματος 5,5. gelir dilimi (%20)
+x_Y15-24,15–24,15–24,15–24,15–24
+x_Y15-24_F,Women 15–24,Женщины 15–24,Γυναίκες 15–24,Kadınlar 15–24
+x_Y15-24_M,Men 15–24,Мужчины 15–24,Άνδρες 15–24,Erkekler 15–24
+x_Y18-24,18–24,18–24,18–24,18–24
+x_Y18-24_F,Women 18–24,Женщины 18–24,Γυναίκες 18–24,Kadınlar 18–24
+x_Y18-24_M,Men 18–24,Мужчины 18–24,Άνδρες 18–24,Erkekler 18–24
+x_SAL,Employees,Наёмные работники,Μισθωτοί,Ücretli çalışanlar
+x_SELF,Self-employed,Самозанятые,Αυτοαπασχολούμενοι,Kendi hesabına çalışanlar
+x_Y25-49,25–49,25–49,25–49,25–49
+x_Y25-49_F,Women 25–49,Женщины 25–49,Γυναίκες 25–49,Kadınlar 25–49
+x_Y25-49_M,Men 25–49,Мужчины 25–49,Άνδρες 25–49,Erkekler 25–49
+x_Y25-29,25–29,25–29,25–29,25–29
+x_Y25-29_F,Women 25–29,Женщины 25–29,Γυναίκες 25–29,Kadınlar 25–29
+x_Y25-29_M,Men 25–29,Мужчины 25–29,Άνδρες 25–29,Erkekler 25–29
+x_F_Y16_74,Women,Женщины,Γυναίκες,Kadınlar
+x_M_Y16_74,Men,Мужчины,Άνδρες,Erkekler
+x_Y16_24,16–24,16–24,16–24,16–24
+x_Y25_34,25–34,25–34,25–34,25–34
+x_Y35_44,35–44,35–44,35–44,35–44
+x_Y45_54,45–54,45–54,45–54,45–54
+x_Y55_64,55–64,55–64,55–64,55–64
+x_Y65_74,65–74,65–74,65–74,65–74
+x_STUD,Students,Учащиеся,Σπουδαστές,Öğrenciler
+x_I0_2,Up to lower secondary,До основного общего включительно,Έως γυμνάσιο,En fazla ortaokul
+x_I3_4,"Upper secondary or post-secondary, non-tertiary","Полное среднее или послесреднее, без высшего",Λύκειο ή μεταδευτεροβάθμια μη τριτοβάθμια εκπαίδευση,Lise veya yükseköğretim dışı lise sonrası eğitim
+x_I5_8,Tertiary education,Высшее образование,Τριτοβάθμια εκπαίδευση,Yükseköğretim
+x_IND_DEG1,Cities,Крупные города,Πόλεις,Kentler
+x_IND_DEG2,Towns and suburbs,Малые города и пригороды,Κωμοπόλεις και προάστια,Kasabalar ve banliyöler
+x_IND_DEG3,Rural areas,Сельские районы,Αγροτικές περιοχές,Kırsal alanlar
+x_HHI_Q1,Income quartile 1,Квартиль дохода 1,Τεταρτημόριο εισοδήματος 1,1. gelir dilimi (%25)
+x_HHI_Q2,Income quartile 2,Квартиль дохода 2,Τεταρτημόριο εισοδήματος 2,2. gelir dilimi (%25)
+x_HHI_Q3,Income quartile 3,Квартиль дохода 3,Τεταρτημόριο εισοδήματος 3,3. gelir dilimi (%25)
+x_HHI_Q4,Income quartile 4,Квартиль дохода 4,Τεταρτημόριο εισοδήματος 4,4. gelir dilimi (%25)
+x_CC_NAT,Cypriot citizens,Граждане Кипра,Κύπριοι πολίτες,Kıbrıs vatandaşları
+x_CC_FOR,Foreign citizens,Иностранные граждане,Αλλοδαποί,Yabancı vatandaşlar
+x_CB_NAT,Born in Cyprus,Родившиеся на Кипре,Γεννημένοι στην Κύπρο,Kıbrıs doğumlular
+x_CB_FOR,Born abroad,Родившиеся за границей,Γεννημένοι στο εξωτερικό,Yurt dışında doğanlar
+x_IND_DCH,Household with children,Семьи с детьми,Νοικοκυριά με παιδιά,Çocuklu hane
+x_IND_NO_DCH,Household without children,Семьи без детей,Νοικοκυριά χωρίς παιδιά,Çocuksuz hane
+x_Y16_24_F,Women 16–24,Женщины 16–24,Γυναίκες 16–24,Kadınlar 16–24
+x_Y16_24_M,Men 16–24,Мужчины 16–24,Άνδρες 16–24,Erkekler 16–24
+x_Y25_34_F,Women 25–34,Женщины 25–34,Γυναίκες 25–34,Kadınlar 25–34
+x_Y25_34_M,Men 25–34,Мужчины 25–34,Άνδρες 25–34,Erkekler 25–34
+x_Y35_44_F,Women 35–44,Женщины 35–44,Γυναίκες 35–44,Kadınlar 35–44
+x_Y35_44_M,Men 35–44,Мужчины 35–44,Άνδρες 35–44,Erkekler 35–44
+x_Y45_54_F,Women 45–54,Женщины 45–54,Γυναίκες 45–54,Kadınlar 45–54
+x_Y45_54_M,Men 45–54,Мужчины 45–54,Άνδρες 45–54,Erkekler 45–54
+x_Y55_64_F,Women 55–64,Женщины 55–64,Γυναίκες 55–64,Kadınlar 55–64
+x_Y55_64_M,Men 55–64,Мужчины 55–64,Άνδρες 55–64,Erkekler 55–64
+x_Y65_74_F,Women 65–74,Женщины 65–74,Γυναίκες 65–74,Kadınlar 65–74
+x_Y65_74_M,Men 65–74,Мужчины 65–74,Άνδρες 65–74,Erkekler 65–74
